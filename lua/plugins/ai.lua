@@ -7,10 +7,10 @@ return {
       provider = "openai_fim_compatible",
 
       n_completions = 1,
-      context_window = 4096,
-      request_timeout = 5,
-      throttle = 500,
-      debounce = 200,
+      context_window = 8192,
+      request_timeout = 10,
+      throttle = 750,
+      debounce = 350,
 
       virtualtext = {
         auto_trigger_ft = { "*" },
@@ -41,7 +41,7 @@ return {
 
           optional = {
             max_tokens = 128,
-            temperature = 0.1,
+            temperature = 0.05,
             top_p = 0.9,
           },
 
