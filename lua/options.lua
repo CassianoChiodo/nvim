@@ -16,3 +16,17 @@ vim.g.clipboard = {
 }
 -- local o = vim.o
 -- o.cursorlineopt ='both' -- to enable cursorline!
+vim.api.nvim_create_autocmd("FileType", {
+  pattern = { "c", "cpp" },
+  callback = function()
+    vim.opt_local.cindent = true
+  end,
+})
+vim.opt.autoindent = true
+vim.opt.smartindent = true
+vim.opt.tabstop = 4
+vim.opt.shiftwidth = 4
+vim.opt.softtabstop = 4
+vim.opt.expandtab = true
+
+vim.cmd("filetype plugin indent on")
