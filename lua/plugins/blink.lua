@@ -52,10 +52,10 @@ return {
                     score_offset = 100,
                 },
 
-                unreal = {
-                    module = "blink-cmp-unreal",
-                    name = "unreal",
-                    score_offset = 10,
+            unreal = {
+                module = "blink-cmp-unreal",
+                name = "unreal",
+                score_offset = 10,
                 },
             },
         },

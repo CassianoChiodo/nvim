@@ -16,7 +16,7 @@ return {
         auto_trigger_ft = { "*" },
 
         keymap = {
-          accept = "<tab>",
+          accept = "<A-e>",
           accept_line = "<A-a>",
           accept_word = "<A-w>",
           accept_n_lines = "<A-z>",
